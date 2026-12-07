@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel Commerce",
+  "description": "Interactive e-commerce operations and order analytics dashboard with live order management, revenue trends, and customer cohorts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
